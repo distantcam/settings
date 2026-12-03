@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Cameron MacFarland",
+  "classifications": [
+    "Setup"
+  ],
+  "identity": "CamSln",
+  "name": "Cam Solution",
+  "shortName": "camsln",
+  "sourceName": "CamSln1",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}

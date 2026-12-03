@@ -1,0 +1,7 @@
+.vs/
+bin/
+obj/
+*.user
+Thumbs.db
+.DS_Store
+.claude/settings.local.json
